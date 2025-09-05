@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Watchlist</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">Movie Watchlist</div>
+        <nav>
+            <ul>
+                <li><a href="#" onclick="showAll()">All Movies</a></li>
+                <li><a href="#" onclick="showWatched()">Watched</a></li>
+                <li><a href="#" onclick="showUnwatched()">Unwatched</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="controls">
+            <input type="text" id="search-input" placeholder="Search movies..." oninput="filterMovies()">
+            <select id="sort-select" onchange="sortMovies()">
+                <option value="name">Sort by Name</option>
+                <option value="watched">Sort by Watched</option>
+            </select>
+            <div class="theme-toggle">
+                <input type="checkbox" id="dark-mode-toggle" onclick="toggleDarkMode()"> Dark Mode
+            </div>
+        </section>
+
+        <section class="add-movie">
+            <input type="text" id="movie-input" placeholder="Enter movie name...">
+            <button onclick="addMovie()">Add Movie</button>
+        </section>
+
+        <section class="movie-list">
+            <ul id="movie-list"></ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Movie Watchlist App | Designed by You</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
